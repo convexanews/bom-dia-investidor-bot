@@ -1,8 +1,8 @@
 {
-  "atualizadoEm": "2026-11-28T19:00:34.581Z",
+  "atualizadoEm": "2026-11-29T19:27:06.250Z",
   "porFormato": {
     "reel": {
-      "posts": 17,
+      "posts": 15,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -20,7 +20,7 @@
   },
   "porPilar": {
     "macro": {
-      "posts": 15,
+      "posts": 13,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -28,7 +28,7 @@
       "taxaInteracaoMedia": null
     },
     "bolsa": {
-      "posts": 16,
+      "posts": 14,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -36,7 +36,7 @@
       "taxaInteracaoMedia": null
     },
     "mundo_empresas": {
-      "posts": 9,
+      "posts": 7,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -52,7 +52,7 @@
       "taxaInteracaoMedia": null
     },
     "exterior": {
-      "posts": 7,
+      "posts": 5,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -86,7 +86,7 @@
   },
   "porHorarioBRT": {
     "12": {
-      "posts": 2,
+      "posts": 1,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -134,7 +134,7 @@
       "taxaInteracaoMedia": null
     },
     "19": {
-      "posts": 3,
+      "posts": 2,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -160,7 +160,7 @@
   },
   "porCTA": {
     "não informado": {
-      "posts": 18,
+      "posts": 16,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
