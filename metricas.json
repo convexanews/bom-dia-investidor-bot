@@ -1,7 +1,7 @@
 [
   {
     "postId": "18138104542735154",
-    "dataColeta": "2026-12-02T09:11:57.764Z",
+    "dataColeta": "2026-12-03T13:37:34.561Z",
     "dataPostagem": "2026-11-13T23:19:08.003Z",
     "tipo": "reel",
     "pilares": [
@@ -50,7 +50,7 @@
   },
   {
     "postId": "18400347598164061",
-    "dataColeta": "2026-12-02T09:11:58.125Z",
+    "dataColeta": "2026-12-03T13:37:34.935Z",
     "dataPostagem": "2026-11-13T17:00:05.373Z",
     "tipo": "reel",
     "pilares": [
@@ -101,7 +101,7 @@
   },
   {
     "postId": "17936994348142388",
-    "dataColeta": "2026-12-02T09:11:58.477Z",
+    "dataColeta": "2026-12-03T13:37:35.306Z",
     "dataPostagem": "2026-11-12T23:17:31.829Z",
     "tipo": "reel",
     "pilares": [
@@ -149,7 +149,7 @@
   },
   {
     "postId": "18099666620112241",
-    "dataColeta": "2026-12-02T09:11:58.835Z",
+    "dataColeta": "2026-12-03T13:37:35.698Z",
     "dataPostagem": "2026-11-12T18:34:12.828Z",
     "tipo": "reel",
     "pilares": [
@@ -197,7 +197,7 @@
   },
   {
     "postId": "18175343734461036",
-    "dataColeta": "2026-12-02T09:11:59.196Z",
+    "dataColeta": "2026-12-03T13:37:36.078Z",
     "dataPostagem": "2026-11-10T22:54:50.618Z",
     "tipo": "reel",
     "pilares": [
@@ -247,7 +247,7 @@
   },
   {
     "postId": "17918589555538677",
-    "dataColeta": "2026-12-02T09:11:59.555Z",
+    "dataColeta": "2026-12-03T13:37:36.460Z",
     "dataPostagem": "2026-11-07T21:30:56.946Z",
     "tipo": "reel",
     "pilares": [
@@ -296,7 +296,7 @@
   },
   {
     "postId": "18080821727732970",
-    "dataColeta": "2026-12-02T09:11:59.912Z",
+    "dataColeta": "2026-12-03T13:37:36.848Z",
     "dataPostagem": "2026-11-07T15:28:36.331Z",
     "tipo": "reel",
     "pilares": [
@@ -344,7 +344,7 @@
   },
   {
     "postId": "18041417261841844",
-    "dataColeta": "2026-12-02T09:12:00.274Z",
+    "dataColeta": "2026-12-03T13:37:37.224Z",
     "dataPostagem": "2026-11-06T22:46:16.729Z",
     "tipo": "reel",
     "pilares": [
@@ -394,7 +394,7 @@
   },
   {
     "postId": "18133977463805736",
-    "dataColeta": "2026-12-02T09:12:00.633Z",
+    "dataColeta": "2026-12-03T13:37:37.684Z",
     "dataPostagem": "2026-11-06T17:41:27.714Z",
     "tipo": "reel",
     "pilares": [
@@ -442,7 +442,7 @@
   },
   {
     "postId": "18350165872271621",
-    "dataColeta": "2026-12-02T09:12:01.000Z",
+    "dataColeta": "2026-12-03T13:37:38.073Z",
     "dataPostagem": "2026-11-05T23:19:09.538Z",
     "tipo": "reel",
     "pilares": [
@@ -490,7 +490,7 @@
   },
   {
     "postId": "18128664542477238",
-    "dataColeta": "2026-12-02T09:12:01.350Z",
+    "dataColeta": "2026-12-03T13:37:38.486Z",
     "dataPostagem": "2026-11-05T17:10:02.055Z",
     "tipo": "reel",
     "pilares": [
@@ -538,7 +538,7 @@
   },
   {
     "postId": "18432092764146187",
-    "dataColeta": "2026-12-02T09:12:01.701Z",
+    "dataColeta": "2026-12-03T13:37:38.866Z",
     "dataPostagem": "2026-11-04T23:17:37.929Z",
     "tipo": "reel",
     "pilares": [
@@ -587,7 +587,7 @@
   },
   {
     "postId": "18076844645583935",
-    "dataColeta": "2026-12-02T09:12:02.057Z",
+    "dataColeta": "2026-12-03T13:37:39.242Z",
     "dataPostagem": "2026-11-04T16:54:17.762Z",
     "tipo": "reel",
     "pilares": [
@@ -636,7 +636,7 @@
   },
   {
     "postId": "17999926397826187",
-    "dataColeta": "2026-12-02T09:12:02.411Z",
+    "dataColeta": "2026-12-03T13:37:39.663Z",
     "dataPostagem": "2026-11-03T16:51:45.109Z",
     "tipo": "alerta",
     "pilares": [],
@@ -646,56 +646,6 @@
     "horarioBRT": null,
     "cta": null,
     "decisaoFormato": null,
-    "insights": {
-      "falhas": [
-        {
-          "metrica": "reach",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "saved",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "shares",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "comments",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "likes",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "plays",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "total_interactions",
-          "erro": "Instagram respondeu 400"
-        }
-      ]
-    }
-  },
-  {
-    "postId": "18108497792461451",
-    "dataColeta": "2026-12-02T09:12:02.767Z",
-    "dataPostagem": "2026-11-02T19:15:44.418Z",
-    "tipo": "reel",
-    "pilares": [
-      "macro",
-      "bolsa",
-      "exterior",
-      "mundo_empresas"
-    ],
-    "peso": 90,
-    "fonte": "Money Times",
-    "titulo": "Ouro sobe quase 2% com derrocada dos preços do petróleo",
-    "horarioBRT": "16",
-    "cta": null,
-    "decisaoFormato": "peso 90: reel; Studio Engine 100/100",
     "insights": {
       "falhas": [
         {
