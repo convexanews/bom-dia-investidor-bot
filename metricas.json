@@ -1,7 +1,7 @@
 [
   {
     "postId": "18138104542735154",
-    "dataColeta": "2026-12-03T13:37:34.561Z",
+    "dataColeta": "2026-12-04T19:48:37.720Z",
     "dataPostagem": "2026-11-13T23:19:08.003Z",
     "tipo": "reel",
     "pilares": [
@@ -50,7 +50,7 @@
   },
   {
     "postId": "18400347598164061",
-    "dataColeta": "2026-12-03T13:37:34.935Z",
+    "dataColeta": "2026-12-04T19:48:38.610Z",
     "dataPostagem": "2026-11-13T17:00:05.373Z",
     "tipo": "reel",
     "pilares": [
@@ -101,7 +101,7 @@
   },
   {
     "postId": "17936994348142388",
-    "dataColeta": "2026-12-03T13:37:35.306Z",
+    "dataColeta": "2026-12-04T19:48:39.498Z",
     "dataPostagem": "2026-11-12T23:17:31.829Z",
     "tipo": "reel",
     "pilares": [
@@ -149,7 +149,7 @@
   },
   {
     "postId": "18099666620112241",
-    "dataColeta": "2026-12-03T13:37:35.698Z",
+    "dataColeta": "2026-12-04T19:48:40.385Z",
     "dataPostagem": "2026-11-12T18:34:12.828Z",
     "tipo": "reel",
     "pilares": [
@@ -197,7 +197,7 @@
   },
   {
     "postId": "18175343734461036",
-    "dataColeta": "2026-12-03T13:37:36.078Z",
+    "dataColeta": "2026-12-04T19:48:41.341Z",
     "dataPostagem": "2026-11-10T22:54:50.618Z",
     "tipo": "reel",
     "pilares": [
@@ -247,7 +247,7 @@
   },
   {
     "postId": "17918589555538677",
-    "dataColeta": "2026-12-03T13:37:36.460Z",
+    "dataColeta": "2026-12-04T19:48:42.223Z",
     "dataPostagem": "2026-11-07T21:30:56.946Z",
     "tipo": "reel",
     "pilares": [
@@ -296,7 +296,7 @@
   },
   {
     "postId": "18080821727732970",
-    "dataColeta": "2026-12-03T13:37:36.848Z",
+    "dataColeta": "2026-12-04T19:48:43.100Z",
     "dataPostagem": "2026-11-07T15:28:36.331Z",
     "tipo": "reel",
     "pilares": [
@@ -344,7 +344,7 @@
   },
   {
     "postId": "18041417261841844",
-    "dataColeta": "2026-12-03T13:37:37.224Z",
+    "dataColeta": "2026-12-04T19:48:43.987Z",
     "dataPostagem": "2026-11-06T22:46:16.729Z",
     "tipo": "reel",
     "pilares": [
@@ -394,7 +394,7 @@
   },
   {
     "postId": "18133977463805736",
-    "dataColeta": "2026-12-03T13:37:37.684Z",
+    "dataColeta": "2026-12-04T19:48:44.863Z",
     "dataPostagem": "2026-11-06T17:41:27.714Z",
     "tipo": "reel",
     "pilares": [
@@ -442,7 +442,7 @@
   },
   {
     "postId": "18350165872271621",
-    "dataColeta": "2026-12-03T13:37:38.073Z",
+    "dataColeta": "2026-12-04T19:48:45.747Z",
     "dataPostagem": "2026-11-05T23:19:09.538Z",
     "tipo": "reel",
     "pilares": [
@@ -490,7 +490,7 @@
   },
   {
     "postId": "18128664542477238",
-    "dataColeta": "2026-12-03T13:37:38.486Z",
+    "dataColeta": "2026-12-04T19:48:46.657Z",
     "dataPostagem": "2026-11-05T17:10:02.055Z",
     "tipo": "reel",
     "pilares": [
@@ -538,7 +538,7 @@
   },
   {
     "postId": "18432092764146187",
-    "dataColeta": "2026-12-03T13:37:38.866Z",
+    "dataColeta": "2026-12-04T19:48:47.541Z",
     "dataPostagem": "2026-11-04T23:17:37.929Z",
     "tipo": "reel",
     "pilares": [
@@ -552,100 +552,6 @@
     "horarioBRT": "20",
     "cta": null,
     "decisaoFormato": "peso 88: reel; Studio Engine 100/100",
-    "insights": {
-      "falhas": [
-        {
-          "metrica": "reach",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "saved",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "shares",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "comments",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "likes",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "plays",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "total_interactions",
-          "erro": "Instagram respondeu 400"
-        }
-      ]
-    }
-  },
-  {
-    "postId": "18076844645583935",
-    "dataColeta": "2026-12-03T13:37:39.242Z",
-    "dataPostagem": "2026-11-04T16:54:17.762Z",
-    "tipo": "reel",
-    "pilares": [
-      "macro",
-      "bolsa",
-      "brasil_eleicoes"
-    ],
-    "peso": 95,
-    "fonte": "Money Times",
-    "titulo": "Gestores desmontam ‘kit Brasil’ e apostam no dólar antes do Copom; maioria agora vê Selic estável",
-    "horarioBRT": "13",
-    "cta": null,
-    "decisaoFormato": "peso 95: reel; Studio Engine 100/100",
-    "insights": {
-      "falhas": [
-        {
-          "metrica": "reach",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "saved",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "shares",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "comments",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "likes",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "plays",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "total_interactions",
-          "erro": "Instagram respondeu 400"
-        }
-      ]
-    }
-  },
-  {
-    "postId": "17999926397826187",
-    "dataColeta": "2026-12-03T13:37:39.663Z",
-    "dataPostagem": "2026-11-03T16:51:45.109Z",
-    "tipo": "alerta",
-    "pilares": [],
-    "peso": 100,
-    "fonte": "Cotação de mercado",
-    "titulo": "NOVA MÁXIMA: Dólar",
-    "horarioBRT": null,
-    "cta": null,
-    "decisaoFormato": null,
     "insights": {
       "falhas": [
         {

@@ -1,16 +1,8 @@
 {
-  "atualizadoEm": "2026-12-03T13:37:39.664Z",
+  "atualizadoEm": "2026-12-04T19:48:47.541Z",
   "porFormato": {
     "reel": {
-      "posts": 13,
-      "alcanceMedio": null,
-      "salvamentosMedios": null,
-      "compartilhamentosMedios": null,
-      "reproducoesMedias": null,
-      "taxaInteracaoMedia": null
-    },
-    "alerta": {
-      "posts": 1,
+      "posts": 12,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -20,7 +12,7 @@
   },
   "porPilar": {
     "macro": {
-      "posts": 11,
+      "posts": 10,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -28,7 +20,7 @@
       "taxaInteracaoMedia": null
     },
     "bolsa": {
-      "posts": 12,
+      "posts": 11,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -66,26 +58,10 @@
       "compartilhamentosMedios": null,
       "reproducoesMedias": null,
       "taxaInteracaoMedia": null
-    },
-    "brasil_eleicoes": {
-      "posts": 1,
-      "alcanceMedio": null,
-      "salvamentosMedios": null,
-      "compartilhamentosMedios": null,
-      "reproducoesMedias": null,
-      "taxaInteracaoMedia": null
     }
   },
   "porHorarioBRT": {
     "12": {
-      "posts": 1,
-      "alcanceMedio": null,
-      "salvamentosMedios": null,
-      "compartilhamentosMedios": null,
-      "reproducoesMedias": null,
-      "taxaInteracaoMedia": null
-    },
-    "13": {
       "posts": 1,
       "alcanceMedio": null,
       "salvamentosMedios": null,
@@ -132,19 +108,11 @@
       "compartilhamentosMedios": null,
       "reproducoesMedias": null,
       "taxaInteracaoMedia": null
-    },
-    "não informado": {
-      "posts": 1,
-      "alcanceMedio": null,
-      "salvamentosMedios": null,
-      "compartilhamentosMedios": null,
-      "reproducoesMedias": null,
-      "taxaInteracaoMedia": null
     }
   },
   "porCTA": {
     "não informado": {
-      "posts": 14,
+      "posts": 12,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
