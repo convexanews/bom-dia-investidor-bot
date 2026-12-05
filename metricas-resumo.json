@@ -1,8 +1,8 @@
 {
-  "atualizadoEm": "2026-12-04T19:48:47.541Z",
+  "atualizadoEm": "2026-12-05T19:25:23.522Z",
   "porFormato": {
     "reel": {
-      "posts": 12,
+      "posts": 10,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -12,7 +12,7 @@
   },
   "porPilar": {
     "macro": {
-      "posts": 10,
+      "posts": 9,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -20,7 +20,7 @@
       "taxaInteracaoMedia": null
     },
     "bolsa": {
-      "posts": 11,
+      "posts": 9,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -36,7 +36,7 @@
       "taxaInteracaoMedia": null
     },
     "fiis": {
-      "posts": 2,
+      "posts": 1,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -45,14 +45,6 @@
     },
     "exterior": {
       "posts": 4,
-      "alcanceMedio": null,
-      "salvamentosMedios": null,
-      "compartilhamentosMedios": null,
-      "reproducoesMedias": null,
-      "taxaInteracaoMedia": null
-    },
-    "renda_fixa": {
-      "posts": 1,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -70,7 +62,7 @@
       "taxaInteracaoMedia": null
     },
     "14": {
-      "posts": 3,
+      "posts": 2,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -102,7 +94,7 @@
       "taxaInteracaoMedia": null
     },
     "20": {
-      "posts": 4,
+      "posts": 3,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -112,7 +104,7 @@
   },
   "porCTA": {
     "não informado": {
-      "posts": 12,
+      "posts": 10,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
