@@ -1,5 +1,11 @@
 [
   {
+    "data": "2026-12-06T18:49:01.966Z",
+    "resultado": "token_invalido",
+    "mensagem": "Publicação pausada: IG_TOKEN inválido ou expirado. Atualize o segredo no GitHub Actions.",
+    "codigo": 190
+  },
+  {
     "data": "2026-12-06T05:53:31.612Z",
     "resultado": "token_invalido",
     "mensagem": "Publicação pausada: IG_TOKEN inválido ou expirado. Atualize o segredo no GitHub Actions.",
@@ -1164,10 +1170,5 @@
     "reelId": "18094492088171908",
     "tipo": "reel",
     "studioQuality": 100
-  },
-  {
-    "data": "2026-10-20T23:38:24.593Z",
-    "resultado": "noticia_encontrada",
-    "mensagem": "Notícia nova encontrada (peso 73): \"SpaceX tem lucro acima do esperado e receita dispara no 3º trimestre; ação sobe\". Realizando postagem..."
   }
 ]
