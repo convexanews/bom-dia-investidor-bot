@@ -1,7 +1,7 @@
 [
   {
     "postId": "18138104542735154",
-    "dataColeta": "2026-12-05T19:25:17.391Z",
+    "dataColeta": "2026-12-06T19:25:08.448Z",
     "dataPostagem": "2026-11-13T23:19:08.003Z",
     "tipo": "reel",
     "pilares": [
@@ -50,7 +50,7 @@
   },
   {
     "postId": "18400347598164061",
-    "dataColeta": "2026-12-05T19:25:18.078Z",
+    "dataColeta": "2026-12-06T19:25:08.803Z",
     "dataPostagem": "2026-11-13T17:00:05.373Z",
     "tipo": "reel",
     "pilares": [
@@ -101,7 +101,7 @@
   },
   {
     "postId": "17936994348142388",
-    "dataColeta": "2026-12-05T19:25:18.749Z",
+    "dataColeta": "2026-12-06T19:25:09.081Z",
     "dataPostagem": "2026-11-12T23:17:31.829Z",
     "tipo": "reel",
     "pilares": [
@@ -149,7 +149,7 @@
   },
   {
     "postId": "18099666620112241",
-    "dataColeta": "2026-12-05T19:25:19.429Z",
+    "dataColeta": "2026-12-06T19:25:09.361Z",
     "dataPostagem": "2026-11-12T18:34:12.828Z",
     "tipo": "reel",
     "pilares": [
@@ -197,7 +197,7 @@
   },
   {
     "postId": "18175343734461036",
-    "dataColeta": "2026-12-05T19:25:20.095Z",
+    "dataColeta": "2026-12-06T19:25:09.635Z",
     "dataPostagem": "2026-11-10T22:54:50.618Z",
     "tipo": "reel",
     "pilares": [
@@ -247,7 +247,7 @@
   },
   {
     "postId": "17918589555538677",
-    "dataColeta": "2026-12-05T19:25:20.776Z",
+    "dataColeta": "2026-12-06T19:25:09.914Z",
     "dataPostagem": "2026-11-07T21:30:56.946Z",
     "tipo": "reel",
     "pilares": [
@@ -296,7 +296,7 @@
   },
   {
     "postId": "18080821727732970",
-    "dataColeta": "2026-12-05T19:25:21.485Z",
+    "dataColeta": "2026-12-06T19:25:10.188Z",
     "dataPostagem": "2026-11-07T15:28:36.331Z",
     "tipo": "reel",
     "pilares": [
@@ -344,7 +344,7 @@
   },
   {
     "postId": "18041417261841844",
-    "dataColeta": "2026-12-05T19:25:22.173Z",
+    "dataColeta": "2026-12-06T19:25:10.480Z",
     "dataPostagem": "2026-11-06T22:46:16.729Z",
     "tipo": "reel",
     "pilares": [
@@ -359,102 +359,6 @@
     "horarioBRT": "19",
     "cta": null,
     "decisaoFormato": "peso 71: reel; Studio Engine 100/100",
-    "insights": {
-      "falhas": [
-        {
-          "metrica": "reach",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "saved",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "shares",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "comments",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "likes",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "plays",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "total_interactions",
-          "erro": "Instagram respondeu 400"
-        }
-      ]
-    }
-  },
-  {
-    "postId": "18133977463805736",
-    "dataColeta": "2026-12-05T19:25:22.845Z",
-    "dataPostagem": "2026-11-06T17:41:27.714Z",
-    "tipo": "reel",
-    "pilares": [
-      "macro",
-      "bolsa"
-    ],
-    "peso": 82,
-    "fonte": "InfoMoney",
-    "titulo": "XP reduz projeção do PIB a 0,3% em 2027; dólar vai a R$ 5,50 e Selic fica em 13,75%",
-    "horarioBRT": "14",
-    "cta": null,
-    "decisaoFormato": "peso 82: reel; Studio Engine 100/100",
-    "insights": {
-      "falhas": [
-        {
-          "metrica": "reach",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "saved",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "shares",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "comments",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "likes",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "plays",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "total_interactions",
-          "erro": "Instagram respondeu 400"
-        }
-      ]
-    }
-  },
-  {
-    "postId": "18350165872271621",
-    "dataColeta": "2026-12-05T19:25:23.521Z",
-    "dataPostagem": "2026-11-05T23:19:09.538Z",
-    "tipo": "reel",
-    "pilares": [
-      "exterior",
-      "mundo_empresas"
-    ],
-    "peso": 77,
-    "fonte": "Suno",
-    "titulo": "Wall Street despenca: S&P 500 cai mais de 4% e Nvidia (NVDA) afunda; entenda",
-    "horarioBRT": "20",
-    "cta": null,
-    "decisaoFormato": "peso 77: reel; Studio Engine 100/100",
     "insights": {
       "falhas": [
         {
