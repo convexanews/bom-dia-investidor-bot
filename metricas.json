@@ -1,7 +1,7 @@
 [
   {
     "postId": "18138104542735154",
-    "dataColeta": "2026-12-06T19:25:08.448Z",
+    "dataColeta": "2026-12-08T00:38:09.203Z",
     "dataPostagem": "2026-11-13T23:19:08.003Z",
     "tipo": "reel",
     "pilares": [
@@ -50,7 +50,7 @@
   },
   {
     "postId": "18400347598164061",
-    "dataColeta": "2026-12-06T19:25:08.803Z",
+    "dataColeta": "2026-12-08T00:38:10.029Z",
     "dataPostagem": "2026-11-13T17:00:05.373Z",
     "tipo": "reel",
     "pilares": [
@@ -101,7 +101,7 @@
   },
   {
     "postId": "17936994348142388",
-    "dataColeta": "2026-12-06T19:25:09.081Z",
+    "dataColeta": "2026-12-08T00:38:11.075Z",
     "dataPostagem": "2026-11-12T23:17:31.829Z",
     "tipo": "reel",
     "pilares": [
@@ -149,7 +149,7 @@
   },
   {
     "postId": "18099666620112241",
-    "dataColeta": "2026-12-06T19:25:09.361Z",
+    "dataColeta": "2026-12-08T00:38:11.906Z",
     "dataPostagem": "2026-11-12T18:34:12.828Z",
     "tipo": "reel",
     "pilares": [
@@ -197,7 +197,7 @@
   },
   {
     "postId": "18175343734461036",
-    "dataColeta": "2026-12-06T19:25:09.635Z",
+    "dataColeta": "2026-12-08T00:38:12.723Z",
     "dataPostagem": "2026-11-10T22:54:50.618Z",
     "tipo": "reel",
     "pilares": [
@@ -212,153 +212,6 @@
     "horarioBRT": "19",
     "cta": null,
     "decisaoFormato": "peso 101: reel; Studio Engine 100/100",
-    "insights": {
-      "falhas": [
-        {
-          "metrica": "reach",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "saved",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "shares",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "comments",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "likes",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "plays",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "total_interactions",
-          "erro": "Instagram respondeu 400"
-        }
-      ]
-    }
-  },
-  {
-    "postId": "17918589555538677",
-    "dataColeta": "2026-12-06T19:25:09.914Z",
-    "dataPostagem": "2026-11-07T21:30:56.946Z",
-    "tipo": "reel",
-    "pilares": [
-      "macro",
-      "bolsa",
-      "mundo_empresas"
-    ],
-    "peso": 73,
-    "fonte": "Money Times",
-    "titulo": "C&A (CEAB3) dispara 23,82%, enquanto Brava Energia (BRAV3) é a pior ação da semana; veja o que rolou no Ibovespa",
-    "horarioBRT": "18",
-    "cta": null,
-    "decisaoFormato": "peso 73: reel; Studio Engine 100/100",
-    "insights": {
-      "falhas": [
-        {
-          "metrica": "reach",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "saved",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "shares",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "comments",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "likes",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "plays",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "total_interactions",
-          "erro": "Instagram respondeu 400"
-        }
-      ]
-    }
-  },
-  {
-    "postId": "18080821727732970",
-    "dataColeta": "2026-12-06T19:25:10.188Z",
-    "dataPostagem": "2026-11-07T15:28:36.331Z",
-    "tipo": "reel",
-    "pilares": [
-      "macro",
-      "bolsa"
-    ],
-    "peso": 96,
-    "fonte": "Money Times",
-    "titulo": "Lucro dos três maiores bancos soma R$ 22,6 bi no 3º trimestre, alta de 2,4% em um ano",
-    "horarioBRT": "12",
-    "cta": null,
-    "decisaoFormato": "peso 96: reel; Studio Engine 100/100",
-    "insights": {
-      "falhas": [
-        {
-          "metrica": "reach",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "saved",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "shares",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "comments",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "likes",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "plays",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "total_interactions",
-          "erro": "Instagram respondeu 400"
-        }
-      ]
-    }
-  },
-  {
-    "postId": "18041417261841844",
-    "dataColeta": "2026-12-06T19:25:10.480Z",
-    "dataPostagem": "2026-11-06T22:46:16.729Z",
-    "tipo": "reel",
-    "pilares": [
-      "macro",
-      "bolsa",
-      "exterior",
-      "mundo_empresas"
-    ],
-    "peso": 71,
-    "fonte": "Money Times",
-    "titulo": "Bolsas de NY fecham sem direção única em meio à recuperação do setor de tech",
-    "horarioBRT": "19",
-    "cta": null,
-    "decisaoFormato": "peso 71: reel; Studio Engine 100/100",
     "insights": {
       "falhas": [
         {

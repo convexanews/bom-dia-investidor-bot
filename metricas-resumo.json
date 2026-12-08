@@ -1,8 +1,8 @@
 {
-  "atualizadoEm": "2026-12-06T19:25:10.481Z",
+  "atualizadoEm": "2026-12-08T00:38:12.723Z",
   "porFormato": {
     "reel": {
-      "posts": 8,
+      "posts": 5,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -12,7 +12,7 @@
   },
   "porPilar": {
     "macro": {
-      "posts": 8,
+      "posts": 5,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -20,7 +20,7 @@
       "taxaInteracaoMedia": null
     },
     "bolsa": {
-      "posts": 8,
+      "posts": 5,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -28,7 +28,7 @@
       "taxaInteracaoMedia": null
     },
     "mundo_empresas": {
-      "posts": 5,
+      "posts": 3,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -44,7 +44,7 @@
       "taxaInteracaoMedia": null
     },
     "exterior": {
-      "posts": 3,
+      "posts": 2,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -53,14 +53,6 @@
     }
   },
   "porHorarioBRT": {
-    "12": {
-      "posts": 1,
-      "alcanceMedio": null,
-      "salvamentosMedios": null,
-      "compartilhamentosMedios": null,
-      "reproducoesMedias": null,
-      "taxaInteracaoMedia": null
-    },
     "14": {
       "posts": 1,
       "alcanceMedio": null,
@@ -77,16 +69,8 @@
       "reproducoesMedias": null,
       "taxaInteracaoMedia": null
     },
-    "18": {
-      "posts": 1,
-      "alcanceMedio": null,
-      "salvamentosMedios": null,
-      "compartilhamentosMedios": null,
-      "reproducoesMedias": null,
-      "taxaInteracaoMedia": null
-    },
     "19": {
-      "posts": 2,
+      "posts": 1,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -104,7 +88,7 @@
   },
   "porCTA": {
     "não informado": {
-      "posts": 8,
+      "posts": 5,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
