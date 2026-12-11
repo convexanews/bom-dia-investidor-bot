@@ -1,5 +1,11 @@
 [
   {
+    "data": "2026-12-11T02:21:01.105Z",
+    "resultado": "token_invalido",
+    "mensagem": "Publicação pausada: IG_TOKEN inválido ou expirado. Atualize o segredo no GitHub Actions.",
+    "codigo": 190
+  },
+  {
     "data": "2026-12-10T01:01:38.042Z",
     "resultado": "token_invalido",
     "mensagem": "Publicação pausada: IG_TOKEN inválido ou expirado. Atualize o segredo no GitHub Actions.",
@@ -1163,10 +1169,5 @@
     "reelId": "17984369343120890",
     "tipo": "reel",
     "studioQuality": 100
-  },
-  {
-    "data": "2026-10-21T14:21:41.382Z",
-    "resultado": "noticia_encontrada",
-    "mensagem": "Notícia nova encontrada (peso 86): \"Wall Street avança com balanço do 3T26 em foco; SpaceX dispara mais de 10%\". Realizando postagem..."
   }
 ]
