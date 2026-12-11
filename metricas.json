@@ -1,7 +1,7 @@
 [
   {
     "postId": "18138104542735154",
-    "dataColeta": "2026-12-10T01:36:14.860Z",
+    "dataColeta": "2026-12-11T04:32:09.422Z",
     "dataPostagem": "2026-11-13T23:19:08.003Z",
     "tipo": "reel",
     "pilares": [
@@ -50,7 +50,7 @@
   },
   {
     "postId": "18400347598164061",
-    "dataColeta": "2026-12-10T01:36:15.315Z",
+    "dataColeta": "2026-12-11T04:32:09.845Z",
     "dataPostagem": "2026-11-13T17:00:05.373Z",
     "tipo": "reel",
     "pilares": [
@@ -101,7 +101,7 @@
   },
   {
     "postId": "17936994348142388",
-    "dataColeta": "2026-12-10T01:36:15.704Z",
+    "dataColeta": "2026-12-11T04:32:10.261Z",
     "dataPostagem": "2026-11-12T23:17:31.829Z",
     "tipo": "reel",
     "pilares": [
@@ -149,7 +149,7 @@
   },
   {
     "postId": "18099666620112241",
-    "dataColeta": "2026-12-10T01:36:16.099Z",
+    "dataColeta": "2026-12-11T04:32:10.703Z",
     "dataPostagem": "2026-11-12T18:34:12.828Z",
     "tipo": "reel",
     "pilares": [
@@ -162,56 +162,6 @@
     "horarioBRT": "15",
     "cta": null,
     "decisaoFormato": "peso 91: reel; Studio Engine 100/100",
-    "insights": {
-      "falhas": [
-        {
-          "metrica": "reach",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "saved",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "shares",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "comments",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "likes",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "plays",
-          "erro": "Instagram respondeu 400"
-        },
-        {
-          "metrica": "total_interactions",
-          "erro": "Instagram respondeu 400"
-        }
-      ]
-    }
-  },
-  {
-    "postId": "18175343734461036",
-    "dataColeta": "2026-12-10T01:36:16.492Z",
-    "dataPostagem": "2026-11-10T22:54:50.618Z",
-    "tipo": "reel",
-    "pilares": [
-      "macro",
-      "bolsa",
-      "exterior",
-      "mundo_empresas"
-    ],
-    "peso": 101,
-    "fonte": "Money Times",
-    "titulo": "Wall Street fecha em queda após dados de inflação dos EUA elevarem temores sobre juros",
-    "horarioBRT": "19",
-    "cta": null,
-    "decisaoFormato": "peso 101: reel; Studio Engine 100/100",
     "insights": {
       "falhas": [
         {
