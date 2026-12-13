@@ -1,8 +1,8 @@
 {
-  "atualizadoEm": "2026-12-12T04:22:29.881Z",
+  "atualizadoEm": "2026-12-13T03:03:37.124Z",
   "porFormato": {
     "reel": {
-      "posts": 4,
+      "posts": 2,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -12,7 +12,7 @@
   },
   "porPilar": {
     "macro": {
-      "posts": 4,
+      "posts": 2,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -20,7 +20,7 @@
       "taxaInteracaoMedia": null
     },
     "bolsa": {
-      "posts": 4,
+      "posts": 2,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -61,16 +61,8 @@
       "reproducoesMedias": null,
       "taxaInteracaoMedia": null
     },
-    "15": {
-      "posts": 1,
-      "alcanceMedio": null,
-      "salvamentosMedios": null,
-      "compartilhamentosMedios": null,
-      "reproducoesMedias": null,
-      "taxaInteracaoMedia": null
-    },
     "20": {
-      "posts": 2,
+      "posts": 1,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
@@ -80,7 +72,7 @@
   },
   "porCTA": {
     "não informado": {
-      "posts": 4,
+      "posts": 2,
       "alcanceMedio": null,
       "salvamentosMedios": null,
       "compartilhamentosMedios": null,
