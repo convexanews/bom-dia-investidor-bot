@@ -1,5 +1,11 @@
 [
   {
+    "data": "2026-12-15T06:09:01.824Z",
+    "resultado": "token_invalido",
+    "mensagem": "Publicação pausada: IG_TOKEN inválido ou expirado. Atualize o segredo no GitHub Actions.",
+    "codigo": 190
+  },
+  {
     "data": "2026-12-14T00:32:24.287Z",
     "resultado": "token_invalido",
     "mensagem": "Publicação pausada: IG_TOKEN inválido ou expirado. Atualize o segredo no GitHub Actions.",
@@ -1157,15 +1163,5 @@
     "data": "2026-10-21T20:16:49.354Z",
     "resultado": "aguardando_intervalo",
     "mensagem": "Aguardando intervalo de 1h30 entre posts. Faltam 23 min."
-  },
-  {
-    "data": "2026-10-21T19:09:49.316Z",
-    "resultado": "postado",
-    "mensagem": "Postagem realizada com sucesso (reel, Studio Engine 100/100): \"“Quando a rentabilidade melhora, eles gastam”: acordo com Einstein reacende alerta sobre a Ânima (ANIM3)\".",
-    "postId": "18124544279317803",
-    "storyId": null,
-    "reelId": "18124544279317803",
-    "tipo": "reel",
-    "studioQuality": 100
   }
 ]
