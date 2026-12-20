@@ -1,5 +1,11 @@
 [
   {
+    "data": "2026-12-20T15:45:19.264Z",
+    "resultado": "token_invalido",
+    "mensagem": "Publicação pausada: IG_TOKEN inválido ou expirado. Atualize o segredo no GitHub Actions.",
+    "codigo": 190
+  },
+  {
     "data": "2026-12-20T03:43:37.587Z",
     "resultado": "token_invalido",
     "mensagem": "Publicação pausada: IG_TOKEN inválido ou expirado. Atualize o segredo no GitHub Actions.",
@@ -1160,15 +1166,5 @@
     "data": "2026-10-22T20:52:54.062Z",
     "resultado": "noticia_encontrada",
     "mensagem": "Notícia nova encontrada (peso 74): \"Arrecadação bate recorde de R$ 239 bilhões, mas perde força e acende alerta para as contas públicas\". Realizando postagem..."
-  },
-  {
-    "data": "2026-10-22T19:06:23.534Z",
-    "resultado": "postado",
-    "mensagem": "Postagem realizada com sucesso (reel, Studio Engine 100/100): \"Arrecadação bate recorde em setembro, mas perde fôlego e acende alerta para meta fiscal, diz XP\".",
-    "postId": "18105045002526940",
-    "storyId": null,
-    "reelId": "18105045002526940",
-    "tipo": "reel",
-    "studioQuality": 100
   }
 ]
