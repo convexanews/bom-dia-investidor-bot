@@ -1,5 +1,11 @@
 [
   {
+    "data": "2026-12-29T16:57:38.407Z",
+    "resultado": "token_invalido",
+    "mensagem": "Publicação pausada: IG_TOKEN inválido ou expirado. Atualize o segredo no GitHub Actions.",
+    "codigo": 190
+  },
+  {
     "data": "2026-12-28T19:46:34.359Z",
     "resultado": "token_invalido",
     "mensagem": "Publicação pausada: IG_TOKEN inválido ou expirado. Atualize o segredo no GitHub Actions.",
@@ -1158,10 +1164,5 @@
     "data": "2026-10-24T03:22:00.898Z",
     "resultado": "fora_horario",
     "mensagem": "Verificação fora do horário de pico (00:22 BRT). Postagens ocorrem entre 06h e 22h."
-  },
-  {
-    "data": "2026-10-24T00:54:48.084Z",
-    "resultado": "sem_noticia",
-    "mensagem": "Nenhuma notícia nova nas últimas 24h. Nada foi postado."
   }
 ]
